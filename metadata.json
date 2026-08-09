@@ -1,0 +1,8 @@
+{
+  "name": "Remix BULL3T-H3LL-R3MiX",
+  "description": "Bullet-H3LL is an intense, high-octane vertical bullet-hell space shooter designed to push player reflexes to the limit. Set against a high-contrast, retro-arcade aesthetic, the game introduces a unique dual-polarity mechanic where players must shift between red and blue shield modes to absorb incoming projectiles, converting enemy fire into fuel for the devastating \"Hyper Plasma Beam.\"\n\nKey Gameplay Features:\n*   **Dual-Polarity Engine:** Master the art of switching shield states in real-time to neutralize matching bullet patterns and fill your \"Core Capacity\" gauge.\n*   **Chain Scoring System:** Achieve higher multipliers by grazing bullets and destroying enemy formations in rapid succession, rewarding aggressive playstyles.\n*   **Multi-Phase Boss Encounters:** Engage in cinematic battles against gargantuan mechanical monstrosities that evolve their attack patterns as their integrity fails.\n*   **Dynamic Audio Synthesis:** Experience a responsive, procedurally generated soundtrack that shifts in intensity and rhythm based on your current combat performance and boss proximity.\n*   **Retro Arcade Immersion:** Features a custom GAM3-THR33 hardware-inspired boot sequence, complete with CRT scanline overlays and terminal-style diagnostic telemetry.\n*   **Strategic Hangar Customization:** Fine-tune your ship’s polarity-shift speed, homing missile payloads, and plasma beam duration to suit your preferred tactical approach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

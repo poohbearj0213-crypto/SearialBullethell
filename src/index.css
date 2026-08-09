@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #050505;
+  --ui-panel: #111111;
+  --polarity-light: #F2F2F2;
+  --polarity-dark: #333333;
+  --accent-blue: #00D1FF;
+  --accent-red: #FF3B3B;
+  --f-mono: 'Courier New', Courier, monospace;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: #ffffff;
+  font-family: var(--f-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  overflow: hidden;
+}
